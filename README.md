@@ -1,6 +1,6 @@
 # GigaCode CLI
 
-**Windows 10 / 11 · x64 · PowerShell · GigaChat 4**
+**Windows 10 / 11 · x64 · CMD и PowerShell · GigaChat 4**
 
 GigaCode работает в терминале из папки проекта. Попроси его разобраться в коде, найти причину ошибки, предложить правки и запустить тесты. В режиме **Request Review** можно посмотреть изменения и подтвердить действия. `Shift+Tab` переключает режим на **Turbo**.
 
@@ -8,7 +8,17 @@ GigaCode работает в терминале из папки проекта. 
 
 ## Установка одной командой
 
-Открой Windows PowerShell от обычного пользователя. Команда выполняет удалённый скрипт, поэтому сначала загляни в [install.ps1](https://github.com/supeston/GigaCode/blob/main/install.ps1).
+Выбери команду для своего терминала. Права администратора не нужны. Обе команды выполняют удалённый скрипт, поэтому сначала загляни в [install.ps1](https://github.com/supeston/GigaCode/blob/main/install.ps1).
+
+**Командная строка (CMD)**
+
+```cmd
+powershell.exe -NoProfile -Command "irm https://raw.githubusercontent.com/supeston/GigaCode/main/install.ps1 | iex"
+```
+
+После установки открой новое окно CMD, чтобы команда `gigacode` стала доступна через PATH. В текущем окне можно запустить `"%LOCALAPPDATA%\GigaCode\bin\gigacode.exe"`.
+
+**PowerShell**
 
 ```powershell
 irm https://raw.githubusercontent.com/supeston/GigaCode/main/install.ps1 | iex
