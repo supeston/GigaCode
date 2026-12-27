@@ -31,8 +31,16 @@ powershell -NoProfile -ExecutionPolicy Bypass -Command "irm https://raw.githubus
 - **Обновление:** `/update` в чате, `gigacode update` в терминале или повторный запуск команды установки.
 - **Удаление** (сохраняет `%USERPROFILE%\.gigacode` и `workspaces`):
 
+**PowerShell**
+
 ```powershell
 $env:GIGACODE_UNINSTALL=1; irm https://raw.githubusercontent.com/supeston/GigaCode/main/install.ps1 | iex
+```
+
+**Командная строка (CMD)**
+
+```cmd
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$env:GIGACODE_UNINSTALL=1; irm https://raw.githubusercontent.com/supeston/GigaCode/main/install.ps1 | iex"
 ```
 
 [Релизы](https://github.com/supeston/GigaCode/releases/latest) · [SHA256SUMS.txt](https://github.com/supeston/GigaCode/releases/latest/download/SHA256SUMS.txt)
