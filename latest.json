@@ -15,12 +15,12 @@
     },
     "app": {
       "version": "0.2.1",
-      "hash": "27f3fe6c6d189d9e620e9e8eaea71b11ab3983677cb8ce3f8315cf4eeb16fa46",
-      "sha256": "ba4cfac7fa75c322e1b6a146b0e193338e97089c4f905dc4b943d5f8243f9de3",
+      "hash": "f9a6ce3f521a548fcb06f636389f77347fe1063e02ec22030873dfff2c68e682",
+      "sha256": "ac0c90da9a8ad3ef93da2237c6351a0b0a1b1e9ec01ec88bcb8145d103d95705",
       "url": "gigacode-app.zip",
-      "size": 2899722,
+      "size": 2899679,
       "files": {
-        "gigacode.exe": "ebae761158ebdebc3790b2fe828f91e3fed94218730b3ac9a53d48940758427a",
+        "gigacode.exe": "259acaa4005268548a7d601ad1bacdcdcd1c6307f3e3580cf0b617809c9c03cd",
         "core/core.js": "204f7eace598e4163058aaa2f75260b07b5bc7c90d2e69e66c5e11488a440057",
         "core/GigaChat4-LICENSE.txt": "d02ed0afc408cb4ed5eb34b233096ad8c3db8b6751cd9385276a6725dbf92925",
         "tui/tui.js": "e16ef3ce9334be5ac37fbe34cfe55601952e78f200605641d2bf5c79034bb03e",
