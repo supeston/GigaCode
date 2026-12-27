@@ -4,7 +4,7 @@
 
 GigaCode работает в терминале из папки проекта. Попроси его разобраться в коде, найти причину ошибки, предложить правки и запустить тесты. В режиме **Request Review** можно посмотреть изменения и подтвердить действия. `Shift+Tab` переключает режим на **Turbo**.
 
-[Последняя версия](https://github.com/supeston/GigaCode/releases/latest) · [Установщик](https://github.com/supeston/GigaCode/blob/main/install.ps1) · [Контрольные суммы](https://github.com/supeston/GigaCode/releases/latest/download/SHA256SUMS.txt)
+[Последняя версия](https://github.com/supeston/GigaCode/releases/latest) · [Установщик](https://github.com/supeston/GigaCode/releases/latest/download/gigacode-setup.exe) · [Контрольные суммы](https://github.com/supeston/GigaCode/releases/latest/download/SHA256SUMS.txt)
 
 ## Установка одной командой
 
@@ -16,7 +16,7 @@ GigaCode работает в терминале из папки проекта. 
 powershell.exe -NoProfile -Command "irm https://raw.githubusercontent.com/supeston/GigaCode/main/install.ps1 | iex"
 ```
 
-После установки открой новое окно CMD, чтобы команда `gigacode` стала доступна через PATH. В текущем окне можно запустить `"%LOCALAPPDATA%\GigaCode\bin\gigacode.exe"`.
+После установки открой новое окно CMD, чтобы команда `gigacode` стала доступна через PATH. В текущем окне можно запустить `"%LOCALAPPDATA%\GigaCode\gigacode.exe"`.
 
 **PowerShell**
 
@@ -24,7 +24,7 @@ powershell.exe -NoProfile -Command "irm https://raw.githubusercontent.com/supest
 irm https://raw.githubusercontent.com/supeston/GigaCode/main/install.ps1 | iex
 ```
 
-Скрипт проверит SHA-256 файлов, установит программу в `%LOCALAPPDATA%\GigaCode\bin`, добавит каталог в пользовательский PATH и создаст ярлык в меню «Пуск». Если используешь Windows Terminal, перезапусти его для появления профиля GigaCode.
+Скрипт проверит SHA-256 установщика и запустит его. Можно скачать `gigacode-setup.exe` по ссылке выше и запустить вручную. Установщик добавит `%LOCALAPPDATA%\GigaCode` в пользовательский PATH и зарегистрирует удаление через параметры Windows. Переоткрой терминал. Для перехода с 0.1.x сначала убери старый каталог `GigaCode\bin` из PATH, чтобы он не перехватывал команду.
 
 ## Первый запрос
 
@@ -32,14 +32,16 @@ irm https://raw.githubusercontent.com/supeston/GigaCode/main/install.ps1 | iex
 2. В папке проекта выполни `gigacode`. В чате введи `/key ТВОЙ_КЛЮЧ`. Также можно передать ключ через переменную окружения `CLOUD_RU_API_KEY`. Храни ключ вне репозитория.
 3. Попробуй запрос «Найди, где обрабатываются ошибки сети, и предложи тест. Пока ничего не меняй».
 
-Запросы и нужные модели фрагменты проекта отправляются в Cloud.ru. Проверь, что можешь передавать эти данные. Без ключа можно посмотреть локальную демонстрацию через `/demo`.
+Запросы и нужные модели фрагменты проекта отправляются в Cloud.ru. Проверь, что можешь передавать эти данные.
 
 | Команда | Действие |
 | --- | --- |
 | `/help` | Команды и горячие клавиши |
 | `/undo` | Откатить правки файлов после последней команды |
 | `/compact` | Сжать историю длинного диалога |
-| `/resume` | Вернуться к прошлой сессии или продолжить очередь |
+| `/chats` | Переключить чат или проект |
+| `/usage` | Статистика диалогов |
+| `/settings` | Режим, порог сжатия, подробность действий |
 | `Esc` | Остановить текущую генерацию или процесс |
 
 ## Скиллы и MCP
@@ -70,15 +72,15 @@ description: Проверка изменений перед коммитом
 
 ## Обновление и удаление
 
-При запуске GigaCode проверяет релизы в фоне и кэширует результат на 12 часов. Когда появится зелёная подсказка, введи `/update` в чате или выполни `gigacode update` в PowerShell. Перезапусти CLI после установки.
+При запуске GigaCode проверяет релизы в фоне. Когда появится зелёная подсказка, введи `/update` в чате или выполни `gigacode update` в PowerShell. Перезапусти CLI после установки.
 
 Чтобы удалить программу, закрой GigaCode и выполни в PowerShell
 
 ```powershell
-(Get-Content -Raw "$env:LOCALAPPDATA\GigaCode\uninstall.ps1") | iex
+& "$env:LOCALAPPDATA\GigaCode\gigacode-setup.exe" --uninstall
 ```
 
-Настройки, ключи, история и расширения в `%USERPROFILE%\.gigacode` сохранятся. Установщик также принимает `-Update` для повторной установки последнего релиза и `-Uninstall` для удаления.
+Настройки, ключи и расширения в `%USERPROFILE%\.gigacode` сохранятся. Журналы в `%LOCALAPPDATA%\GigaCode\workspaces` также останутся на диске.
 
 ---
 
