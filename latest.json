@@ -1,5 +1,71 @@
 {
-  "version": "0.1.21",
-  "sha256": "fd3975956379042896146e0fe85f853b324abdd68f29ba6ce2eecfa065d6413e",
-  "iconSha256": "4e6114758a4eba14e7dad495b34955882dd9e1be7dc94e95cd0088664228d283"
+  "version": "0.2.0",
+  "runtimeVersion": "1.5.0",
+  "modules": {
+    "launcher": {
+      "version": "0.2.0",
+      "hash": "f1ca1aa83fad7a26515f4a1ed36207d5bcd2759966898cf04c9552b38071f545",
+      "sha256": "85ba4087d5556eed1a78cd733d1825c099683b486527219445854bfd58cfc36a",
+      "url": "launcher.zip",
+      "size": 132948,
+      "files": {
+        "gigacode.exe": "c0459df829aafe2c4202500304036b667c12089431142dac1c8fd81c28b622bb"
+      }
+    },
+    "runtime": {
+      "version": "1.5.0",
+      "hash": "4154991e8fe41dad57bc487dd2c9465ec73d2b3451e4e4fec31e5226c35b9518",
+      "sha256": "cd656879b51440c4de830c4c47428561c5f3d7cd52fc8c235c13da38eaa37642",
+      "url": "runtime-win-x64.zip",
+      "size": 82078387,
+      "files": {
+        "runtime/bun.exe": "19c7f6a954e07af88d7bd7dbdbef6fc8f77a361a2dbd0d11d96f45cb45d0734e"
+      }
+    },
+    "core": {
+      "version": "0.2.0",
+      "hash": "d8c08175367627215f1d9b1b2a4d3afbce0636f1ec09f51ca60e094fbbb39bf9",
+      "sha256": "8311d67e1a7b8d1bd9dba86ad1bdb13957b1e41f1d54a57aad4d9c95d44eb477",
+      "url": "core.zip",
+      "size": 2317592,
+      "files": {
+        "core/core.js": "c95a36589a4e9ea630ef298a97ef32945bc0760ac26ca5710c06989b17251466",
+        "core/GigaChat4-LICENSE.txt": "d02ed0afc408cb4ed5eb34b233096ad8c3db8b6751cd9385276a6725dbf92925"
+      }
+    },
+    "tui": {
+      "version": "0.2.0",
+      "hash": "4320bfda162f6ce3ea64162656bb96ea199f22a7012b3f4f8cb6fdd190865c1b",
+      "sha256": "3b7d19bd00d49fc871f696163f122351eedd00a018b74a4d41680125a5a77212",
+      "url": "tui.zip",
+      "size": 201394,
+      "files": {
+        "tui/tui.js": "c852081d72792fe26944f19afefe0ddf2e9a8ee67f554b271bc44e912e33b9fa"
+      }
+    },
+    "skills": {
+      "version": "0.2.0",
+      "hash": "4e20d6bbd39485963546451c8ac6ed4321254ea56b223d7b6155ab30ac1da3aa",
+      "sha256": "b51296e8a977322597a4b7db27ffb73dec624c39cf2432ed31654d2dcbc93788",
+      "url": "skills.zip",
+      "size": 4091,
+      "files": {
+        "builtin/skills/gigacode-guide/SKILL.md": "5805b62743e9fffd3c08adac075f96b4c4baf97d6ebd784fe01a9538e24f5bdb",
+        "builtin/skills/migrate-skills/SKILL.md": "5e19f315bdcdd1afe786a7dcc42c9bb2d418fd37f7e41841146518653e01e972",
+        "builtin/skills/self-audit/SKILL.md": "455f2b44a07c88fa14bc81419b985116322d1e0ce56efd14344ea6640d2fc4ea",
+        "builtin/skills/skill-creator/SKILL.md": "e5288f67f32638b9fd45b1c4a13cab1e3642ba0d6edfab8d1dcb40bd9bec03d9"
+      }
+    },
+    "assets": {
+      "version": "0.2.0",
+      "hash": "88a8c777a25e65775341fb1746dffa7d8ab431d6841b085c35f5d2e13ab7a4ef",
+      "sha256": "915aa7dae7f4fdf1a28722dbeb241e5b8bd882d63ceb1dc726458cc6a6f1b837",
+      "url": "assets.zip",
+      "size": 3060046,
+      "files": {
+        "assets/icon.png": "4e6114758a4eba14e7dad495b34955882dd9e1be7dc94e95cd0088664228d283",
+        "assets/gigacode.ico": "8d8db7b4672084f29db088cf7ef6fd835c92df5da46c8eb52443ac041ce0537c"
+      }
+    }
+  }
 }
