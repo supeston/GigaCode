@@ -1,5 +1,5 @@
 {
-  "version": "0.2.14",
+  "version": "0.2.15",
   "runtimeVersion": "1.5.0",
   "modules": {
     "runtime": {
@@ -14,16 +14,16 @@
       "file": "runtime-win-x64.zip"
     },
     "app": {
-      "version": "0.2.14",
-      "hash": "bf6f7784c913ed27e8c2f9bad51cd0a6ca005d9ebfb96dbb8105907fa468bcb6",
-      "sha256": "6c3814bb5d285379a16d33b1796c4a4c26cca24d993b0b52ea545dbf42501816",
+      "version": "0.2.15",
+      "hash": "1a74a71beb6a000cdeb8225b3449565788ed2cfa37b650b87fc4679502211042",
+      "sha256": "86393714c43860b5f39c9c4ef7101bf9c501a99db9ea0caaf4f7dde2314382de",
       "url": "gigacode-app.zip",
-      "size": 3023645,
+      "size": 3064224,
       "files": {
-        "gigacode.exe": "1e7b002ee7eb0af0411bb9022f9337e2f64b16662ca71becf42ad588430c42c7",
-        "core/core.js": "1416672ef907b8e50180a18b00fe4b51ff9c61ff9d0affb5d60b0cec16d2f7e9",
+        "gigacode.exe": "f1c0e408ab8dc647ed00f17a48ea999cefafc7bab0625ed2e4e0262952c6d23e",
+        "core/core.js": "526a8e8031d367a85d6aa918ec1b94b4fdb0fe1ce88a285ee8108f3ee82829a5",
         "core/GigaChat4-LICENSE.txt": "d02ed0afc408cb4ed5eb34b233096ad8c3db8b6751cd9385276a6725dbf92925",
-        "tui/tui.js": "fb2218c4c4eddf4036656fed5f87f02b10163b369819e36c14aec13fe97dcc72",
+        "tui/tui.js": "2893ebdbd50fcb6562a477a36173525957c1d98bb335482ba31168f66e81146a",
         "builtin/skills/gigacode-guide/SKILL.md": "20be9328bfdc1fff6c4ba9457a97efac05fca5178be350da29b730e6722705d1",
         "builtin/skills/migrate-skills/SKILL.md": "37ab13445e4972980437de7ae3f4fd3e274009f51de570d86124f3593fa7c992",
         "builtin/skills/self-audit/SKILL.md": "0338dabe43b47251f3a44cdc6332ccb40380ffa29f2cb7e915fa3711dfc99ccc",
